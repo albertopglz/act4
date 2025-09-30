@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Alberto",
+    "email": "alberto@gmail.com",
+    "contraseña": "pass123"
+  },
+  {
+    "nombre": "Lucía",
+    "email": "lucia@gmail.com",
+    "contraseña": "abc456"
+  },
+  {
+    "nombre": "Carlos",
+    "email": "carlos@gmail.com",
+    "contraseña": "qwerty"
+  },
+  {
+    "nombre": "Mariana",
+    "email": "mariana@gmail.com",
+    "contraseña": "xyz789"
+  },
+  {
+    "nombre": "Jorge",
+    "email": "jorge@gmail.com",
+    "contraseña": "123456"
+  }
+]

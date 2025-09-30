@@ -1,0 +1,37 @@
+[
+  {
+    "nombre": "JavaScript Básico",
+    "duracion": "4 semanas",
+    "instructor": "Alberto",
+    "costo": 2000,
+    "estudiantes": []
+  },
+  {
+    "nombre": "Node.js Intermedio",
+    "duracion": "6 semanas",
+    "instructor": "Lucía",
+    "costo": 3000,
+    "estudiantes": []
+  },
+  {
+    "nombre": "React Avanzado",
+    "duracion": "8 semanas",
+    "instructor": "Carlos",
+    "costo": 4000,
+    "estudiantes": []
+  },
+  {
+    "nombre": "Python para Data Science",
+    "duracion": "10 semanas",
+    "instructor": "Mariana",
+    "costo": 5000,
+    "estudiantes": []
+  },
+  {
+    "nombre": "Bases de Datos SQL",
+    "duracion": "5 semanas",
+    "instructor": "Jorge",
+    "costo": 2500,
+    "estudiantes": []
+  }
+]

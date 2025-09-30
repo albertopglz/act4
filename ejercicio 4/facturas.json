@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "cliente": "Alberto",
+    "productos": [
+      {
+        "nombre": "Laptop",
+        "precio": 15000,
+        "cantidad": 1
+      }
+    ],
+    "total": 15000
+  },
+  {
+    "id": 2,
+    "cliente": "Lucía",
+    "productos": [
+      {
+        "nombre": "Camiseta",
+        "precio": 350,
+        "cantidad": 2
+      }
+    ],
+    "total": 700
+  },
+  {
+    "id": 3,
+    "cliente": "Carlos",
+    "productos": [
+      {
+        "nombre": "Smartphone",
+        "precio": 12000,
+        "cantidad": 1
+      }
+    ],
+    "total": 12000
+  },
+  {
+    "id": 4,
+    "cliente": "Mariana",
+    "productos": [
+      {
+        "nombre": "Zapatos",
+        "precio": 800,
+        "cantidad": 2
+      }
+    ],
+    "total": 1600
+  },
+  {
+    "id": 5,
+    "cliente": "Jorge",
+    "productos": [
+      {
+        "nombre": "Libro",
+        "precio": 250,
+        "cantidad": 4
+      }
+    ],
+    "total": 1000
+  }
+]

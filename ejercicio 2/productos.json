@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Laptop",
+    "precio": 15000,
+    "categoria": "Electrónica",
+    "stock": 10
+  },
+  {
+    "nombre": "Camiseta",
+    "precio": 350,
+    "categoria": "Ropa",
+    "stock": 50
+  },
+  {
+    "nombre": "Smartphone",
+    "precio": 12000,
+    "categoria": "Electrónica",
+    "stock": 15
+  },
+  {
+    "nombre": "Zapatos",
+    "precio": 800,
+    "categoria": "Calzado",
+    "stock": 20
+  },
+  {
+    "nombre": "Libro",
+    "precio": 250,
+    "categoria": "Educación",
+    "stock": 100
+  }
+]

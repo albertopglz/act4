@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Alberto",
+    "puesto": "Ingeniero",
+    "salario": 20000,
+    "añosExperiencia": 5
+  },
+  {
+    "nombre": "Lucía",
+    "puesto": "Medico",
+    "salario": 25000,
+    "añosExperiencia": 8
+  },
+  {
+    "nombre": "Carlos",
+    "puesto": "Arquitecto",
+    "salario": 18000,
+    "añosExperiencia": 3
+  },
+  {
+    "nombre": "Mariana",
+    "puesto": "Abogada",
+    "salario": 22000,
+    "añosExperiencia": 6
+  },
+  {
+    "nombre": "Jorge",
+    "puesto": "Economista",
+    "salario": 21000,
+    "añosExperiencia": 4
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Alberto",
+    "telefono": "555-1234",
+    "email": "alberto@gmail.com",
+    "saldo": 5000
+  },
+  {
+    "nombre": "Lucía",
+    "telefono": "555-5678",
+    "email": "lucia@gmail.com",
+    "saldo": 3000
+  },
+  {
+    "nombre": "Carlos",
+    "telefono": "555-9012",
+    "email": "carlos@gmail.com",
+    "saldo": 4000
+  },
+  {
+    "nombre": "Mariana",
+    "telefono": "555-3456",
+    "email": "mariana@gmail.com",
+    "saldo": 3500
+  },
+  {
+    "nombre": "Jorge",
+    "telefono": "555-7890",
+    "email": "jorge@gmail.com",
+    "saldo": 4500
+  }
+]

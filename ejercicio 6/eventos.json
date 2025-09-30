@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Concierto Rock",
+    "fecha": "2025-10-15",
+    "lugar": "Auditorio Nacional",
+    "costoEntrada": 1200
+  },
+  {
+    "nombre": "Feria del Libro",
+    "fecha": "2025-11-01",
+    "lugar": "Centro Cultural",
+    "costoEntrada": 150
+  },
+  {
+    "nombre": "Exposición de Arte",
+    "fecha": "2025-12-05",
+    "lugar": "Museo de Arte",
+    "costoEntrada": 200
+  },
+  {
+    "nombre": "Festival de Cine",
+    "fecha": "2026-01-20",
+    "lugar": "Cinepolis Plaza",
+    "costoEntrada": 250
+  },
+  {
+    "nombre": "Conferencia Tecnología",
+    "fecha": "2026-02-10",
+    "lugar": "Hotel Grand",
+    "costoEntrada": 500
+  }
+]

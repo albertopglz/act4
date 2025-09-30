@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "don chucho",
+    "especie": "Perro",
+    "edad": 3,
+    "dueño": "Alberto"
+  },
+  {
+    "nombre": "Michi",
+    "especie": "Gato",
+    "edad": 2,
+    "dueño": "Lucía"
+  },
+  {
+    "nombre": "Heaven",
+    "especie": "Perro",
+    "edad": 5,
+    "dueño": "Devin"
+  },
+  {
+    "nombre": "Moon",
+    "especie": "Gato",
+    "edad": 1,
+    "dueño": "Mariana"
+  },
+  {
+    "nombre": "Nemo",
+    "especie": "Pez",
+    "edad": 1,
+    "dueño": "Jorge"
+  }
+]
